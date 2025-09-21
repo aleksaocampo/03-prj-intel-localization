@@ -1,0 +1,167 @@
+/* Add your CSS here */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  line-height: 1.6;
+  background: #2E5894;
+  color: #ffffff;
+  padding: 1rem;
+}
+
+header {
+  padding: 1rem;
+  text-align: center;
+  margin-bottom: 2 rem;
+}
+
+header h1 {
+  font-size: 70px;
+  line-height: 1.1; /* Add this line, or use a value like 1 or 1.05 for even less space */
+  margin: 10px;
+}
+header p {
+  margin: 10px;
+  line-height: 1.2;
+  font-size: 18px;
+}
+
+img.logo {
+  width: 50px;
+  object-position: center;
+}
+
+img.founded {
+  width: 150px;
+  height: 130px;
+  margin: auto;
+  border-radius: 30px;
+}
+
+img.first  {
+  width: 150px;
+  height: 130px;
+  margin: auto;
+  border-radius: 30px;
+}
+
+img.x86  {
+  width: 150px;
+  height: 130px;
+  margin: auto;
+  border-radius: 30px;
+}
+
+img.bit32  {
+  width: 150px;
+  height: 130px;
+  margin: auto;
+  border-radius: 30px;
+}
+img.GHG  {
+  width: 150px;
+  height: 130px;
+  margin: auto;
+  border-radius: 30px;
+}
+img.rise  {
+  width: 150px;
+  height: 130px;
+  margin: auto;
+  border-radius: 30px;
+}
+img.net-zero  {
+  width: 150px;
+  height: 130px;
+  margin: auto;
+  border-radius: 30px;
+}
+img.renewable  {
+  width: 150px;
+  height: 130px;
+  margin: auto;
+  border-radius: 30px;
+}
+img.sustainability  {
+  width: 150px;
+  height: 130px;
+  margin: auto;
+  border-radius: 30px;
+}
+.timeline {
+  display: flex;
+  gap: 2rem;
+  justify-content: flex-start;
+  margin: auto;
+  flex-wrap: nowrap;
+  overflow-x: auto;           /* Enable horizontal scrolling */
+  padding-bottom: 1rem;
+  scroll-snap-type: x mandatory; /* Enable horizontal scroll snap */
+}
+
+/* Each card: snap to start of container */
+.timeline .card {
+  flex: 0 0 220px;
+  scroll-snap-align: start;      /* Snap each card to the start */
+}
+
+.timeline .card h2 {
+  font-size: 20px;
+}
+
+/* On small/vertical screens, stack cards vertically */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 25px; /* Make the main title smaller on small screens */
+    line-height: 1.05; /* Keep lines close together */
+  }
+
+  /* Center all content and add space on the sides for small screens */
+  body {
+    max-width: 500px;      /* Set a maximum width for the content */
+    margin: 0 auto;        /* Center the body horizontally */
+    padding: 1rem;         /* Add padding for space on the sides */
+  }
+
+  .timeline {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .timeline .card {
+    width: 100%;
+  }
+
+  /* Center the header image on small screens */
+  header img {
+    display: block;              /* Make image a block element */
+    margin-left: auto;           /* Auto margin left */
+    margin-right: auto;          /* Auto margin right */
+    margin-bottom: 1rem;         /* Optional: add space below image */
+  }
+}
+
+.card {
+  background: #5175A7;
+  border-radius: 8px;
+  width: 220px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.timeline .card h2 {
+  font-size: 24px; /* You can change 20px to any size you like */
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+p {
+  text-align: center;
+}
