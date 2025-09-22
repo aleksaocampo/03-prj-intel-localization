@@ -23,7 +23,9 @@ header h1 {
   font-size: 70px;
   line-height: 1.1; /* Add this line, or use a value like 1 or 1.05 for even less space */
   margin: 10px;
+  font-weight: bold;
 }
+
 header p {
   margin: 10px;
   line-height: 1.2;
@@ -104,12 +106,14 @@ img.sustainability  {
 }
 
 /* Each card: snap to start of container */
-.timeline .card {
+
+.timeline .timeline-card {
   flex: 0 0 220px;
   scroll-snap-align: start;      /* Snap each card to the start */
 }
 
-.timeline .card h2 {
+
+.timeline .timeline-card h2 {
   font-size: 20px;
 }
 
@@ -131,8 +135,13 @@ img.sustainability  {
     flex-direction: column;
     gap: 1.5rem;
   }
-  .timeline .card {
+  .timeline .timeline-card {
     width: 100%;
+  }
+
+  /* Add space between columns in three-col-section on small screens */
+  .three-col-section .col {
+    margin-bottom: 2rem;
   }
 
   /* Center the header image on small screens */
@@ -144,7 +153,8 @@ img.sustainability  {
   }
 }
 
-.card {
+
+.timeline-card {
   background: #5175A7;
   border-radius: 8px;
   width: 220px;
@@ -153,15 +163,30 @@ img.sustainability  {
   text-align: center;
 }
 
-.timeline .card h2 {
-  font-size: 24px; /* You can change 20px to any size you like */
+/* Add space between images and text in timeline cards */
+.timeline-card img {
+  margin-bottom: 16px;
 }
 
-.card:hover {
+
+.timeline-card:hover {
   transform: translateY(-8px) scale(1.03);
   box-shadow: 0 6px 16px rgba(0,0,0,0.15);
 }
 
 p {
   text-align: center;
+}
+
+.three-col-section {
+  background: #5175A7; /* Example color, change as you like */
+  padding: 2rem 0;     /* Adds space above and below */
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+/* Make 'Learn More' links white in the three-column section */
+.three-col-section a {
+  color: #fff;
+  text-decoration: underline;
 }
